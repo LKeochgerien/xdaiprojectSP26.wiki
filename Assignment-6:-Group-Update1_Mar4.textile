@@ -20,5 +20,5 @@ The learning need arises from experiences such as the Hengshui model, which emph
 
 *Lourdes:*
 * Created a Slack channel with specialized tabs such as Agenda, Project Overview, and Project Tracker. This one-stop shop allows for easier access. 
-!url(alt)! * Created a Google Drive Folder to house all materials related to the project. 
+* Created a Google Drive Folder to house all materials related to the project. 
 * Brainstormed and collaborated on ideas with team members during weekly Zoom meeting. 
