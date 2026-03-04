@@ -14,11 +14,11 @@ The learning need arises from experiences such as the Hengshui model, which emph
 
 *Footnote: Contribution of each group member (this footnote need to be a short line after each group submission)*
 
-*Rana: *
+*Rana:*
 Suggested focusing on neurodivergent students and proposed the AI agent concept for monitoring behavioral patterns across environments.
 Brainstormed various ideas and perspectives with the team in the meeting to narrow them down into one clear and focused direction for the project.
 
-*Lourdes: *
+*Lourdes:*
 * Created a Slack channel with specialized tabs such as Agenda, Project Overview, and Project Tracker. This one-stop shop allows for easier access. 
 * Created a Google Drive Folder to house all materials related to the project. 
 * Brainstormed and collaborated on ideas with team members during weekly Zoom meeting. 
